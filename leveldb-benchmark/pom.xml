@@ -21,7 +21,7 @@
     <parent>
         <artifactId>leveldb-project</artifactId>
         <groupId>org.iq80.leveldb</groupId>
-        <version>0.13-SNAPSHOT</version>
+        <version>0.12-rsanders16</version>
     </parent>
 
     <artifactId>leveldb-benchmark</artifactId>

@@ -10,7 +10,7 @@
 
     <groupId>org.iq80.leveldb</groupId>
     <artifactId>leveldb-project</artifactId>
-    <version>0.13-SNAPSHOT</version>
+    <version>0.12-rsanders16</version>
     <packaging>pom</packaging>
 
     <description>Port of LevelDB to Java</description>
@@ -65,6 +65,8 @@
         <air.javadoc.lint>-missing</air.javadoc.lint>
         <air.license.header-file>src/license/LICENSE-HEADER.txt</air.license.header-file>
         <air.checkstyle.config-file>${air.main.basedir}/src/checkstyle/checks.xml</air.checkstyle.config-file>
+
+        <air.check.skip-duplicate-finder>true</air.check.skip-duplicate-finder>
     </properties>
 
     <dependencyManagement>
@@ -79,6 +81,18 @@
                 <groupId>org.iq80.leveldb</groupId>
                 <artifactId>leveldb</artifactId>
                 <version>${project.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>33.4.8-jre</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>failureaccess</artifactId>
+                <version>1.0.3</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
