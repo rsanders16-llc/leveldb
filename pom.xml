@@ -10,7 +10,7 @@
 
     <groupId>org.iq80.leveldb</groupId>
     <artifactId>leveldb-project</artifactId>
-    <version>0.12-rsanders16</version>
+    <version>0.13-rsanders16</version>
     <packaging>pom</packaging>
 
     <description>Port of LevelDB to Java</description>
@@ -86,7 +86,7 @@
             <dependency>
                 <groupId>com.google.guava</groupId>
                 <artifactId>guava</artifactId>
-                <version>33.4.8-jre</version>
+                <version>33.8.0-jre</version>
             </dependency>
 
             <dependency>
